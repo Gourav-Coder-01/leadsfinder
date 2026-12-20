@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "npm run install:all",
+  "buildCommand": "npm run build",
+  "outputDirectory": "client/dist",
+  "functions": { "api/search.js": { "maxDuration": 120 } }
+}
